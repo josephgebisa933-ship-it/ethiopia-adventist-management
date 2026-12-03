@@ -32,6 +32,9 @@ database/seeds/02_permissions.sql
 database/seeds/03_role_permissions.sql
 database/seeds/04_org_types.sql
 database/seeds/05_superadmin.sql
+database/phase3_members.sql
+database/phase4_pastors.sql
+database/phase8_finance.sql
 ```
 
 ### 2. Configure environment
