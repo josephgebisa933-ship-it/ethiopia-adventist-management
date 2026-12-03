@@ -1,0 +1,90 @@
+/* ============================================================
+   AMMS Design Tokens
+   SDA-inspired palette — no copyrighted assets used.
+   ============================================================ */
+:root {
+  /* Brand */
+  --color-primary:        #1A3A6B;   /* Deep navy blue — primary buttons, sidebar bg */
+  --color-primary-light:  #2756A3;   /* Hover states */
+  --color-primary-dark:   #122A4F;   /* Active / pressed */
+  --color-primary-50:     #EBF0F9;   /* Subtle tint backgrounds */
+
+  --color-accent:         #C8A951;   /* Gold — highlights, active nav, badges */
+  --color-accent-light:   #F0D98B;
+  --color-accent-dark:    #9C7E2E;
+
+  /* Semantic */
+  --color-success:        #2E7D32;
+  --color-success-light:  #E8F5E9;
+  --color-warning:        #E65100;
+  --color-warning-light:  #FFF3E0;
+  --color-danger:         #B71C1C;
+  --color-danger-light:   #FFEBEE;
+  --color-info:           #0277BD;
+  --color-info-light:     #E1F5FE;
+
+  /* Neutral */
+  --color-bg:             #F5F7FA;   /* Page background */
+  --color-surface:        #FFFFFF;   /* Cards, panels */
+  --color-surface-hover:  #F0F4F8;
+  --color-border:         #DDE3EC;
+  --color-border-strong:  #B0BEC5;
+
+  /* Typography */
+  --color-text:           #1A1A2E;   /* Body text */
+  --color-text-secondary: #4A5568;
+  --color-muted:          #718096;
+  --color-placeholder:    #A0AEC0;
+
+  /* Sidebar */
+  --sidebar-width:        260px;
+  --sidebar-collapsed:    68px;
+  --sidebar-bg:           #1A3A6B;
+  --sidebar-text:         #CBD5E0;
+  --sidebar-active-bg:    #2756A3;
+  --sidebar-active-text:  #FFFFFF;
+  --sidebar-hover-bg:     rgba(255,255,255,0.08);
+
+  /* Topbar */
+  --topbar-height:        60px;
+  --topbar-bg:            #FFFFFF;
+  --topbar-border:        #DDE3EC;
+
+  /* Typography scale */
+  --font-family-base:    'Segoe UI', system-ui, -apple-system, sans-serif;
+  --font-size-xs:        0.75rem;    /* 12px */
+  --font-size-sm:        0.875rem;   /* 14px */
+  --font-size-base:      1rem;       /* 16px */
+  --font-size-lg:        1.125rem;   /* 18px */
+  --font-size-xl:        1.25rem;    /* 20px */
+  --font-size-2xl:       1.5rem;     /* 24px */
+  --font-size-3xl:       1.875rem;   /* 30px */
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+
+  /* Radius */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   12px;
+  --radius-xl:   16px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-xs:  0 1px 2px rgba(0,0,0,0.05);
+  --shadow-sm:  0 1px 4px rgba(0,0,0,0.08);
+  --shadow-md:  0 4px 12px rgba(0,0,0,0.10);
+  --shadow-lg:  0 8px 24px rgba(0,0,0,0.12);
+
+  /* Transitions */
+  --transition-fast:   150ms ease;
+  --transition-normal: 250ms ease;
+}

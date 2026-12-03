@@ -1,0 +1,200 @@
+/* ============================================================
+   AMMS — Global Styles
+   ============================================================ */
+@import './variables.css';
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  background-color: var(--color-bg);
+  line-height: 1.6;
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--color-primary-light);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+img, svg { display: block; max-width: 100%; }
+
+/* ── Utility helpers ── */
+.text-primary     { color: var(--color-primary) !important; }
+.text-accent      { color: var(--color-accent) !important; }
+.text-muted       { color: var(--color-muted) !important; }
+.text-danger      { color: var(--color-danger) !important; }
+.text-success     { color: var(--color-success) !important; }
+.text-warning     { color: var(--color-warning) !important; }
+
+.bg-primary-50    { background-color: var(--color-primary-50) !important; }
+
+/* ── Card ── */
+.amms-card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--color-border);
+  padding: var(--space-6);
+}
+
+/* ── Page header ── */
+.page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--space-6);
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+.page-header h1 {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+  color: var(--color-primary);
+}
+.page-header p {
+  font-size: var(--font-size-sm);
+  color: var(--color-muted);
+  margin-top: 2px;
+}
+
+/* ── Status badges ── */
+.badge-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 10px;
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  text-transform: capitalize;
+}
+.badge-status.active    { background: var(--color-success-light); color: var(--color-success); }
+.badge-status.inactive  { background: #F3F4F6; color: #6B7280; }
+.badge-status.pending   { background: var(--color-warning-light); color: var(--color-warning); }
+.badge-status.approved  { background: var(--color-success-light); color: var(--color-success); }
+.badge-status.rejected  { background: var(--color-danger-light); color: var(--color-danger); }
+.badge-status.suspended { background: var(--color-danger-light); color: var(--color-danger); }
+
+/* ── Form helpers ── */
+.form-label { font-weight: 500; font-size: var(--font-size-sm); color: var(--color-text); }
+.form-control:focus, .form-select:focus {
+  border-color: var(--color-primary-light);
+  box-shadow: 0 0 0 3px rgba(39, 86, 163, 0.15);
+  outline: none;
+}
+.invalid-feedback { font-size: var(--font-size-xs); color: var(--color-danger); }
+
+/* ── Buttons ── */
+.btn-primary-amms {
+  background: var(--color-primary);
+  color: #fff;
+  border: none;
+  border-radius: var(--radius-md);
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: background var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.btn-primary-amms:hover:not(:disabled) { background: var(--color-primary-light); }
+.btn-primary-amms:disabled { opacity: 0.65; cursor: not-allowed; }
+
+.btn-outline-amms {
+  background: transparent;
+  color: var(--color-primary);
+  border: 1.5px solid var(--color-primary);
+  border-radius: var(--radius-md);
+  padding: 0.5rem 1.25rem;
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+.btn-outline-amms:hover:not(:disabled) {
+  background: var(--color-primary-50);
+}
+
+/* ── Alert messages ── */
+.alert-amms {
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  font-size: var(--font-size-sm);
+  display: flex;
+  align-items: flex-start;
+  gap: var(--space-3);
+}
+.alert-amms.error   { background: var(--color-danger-light);  color: var(--color-danger); }
+.alert-amms.success { background: var(--color-success-light); color: var(--color-success); }
+.alert-amms.info    { background: var(--color-info-light);    color: var(--color-info); }
+.alert-amms.warning { background: var(--color-warning-light); color: var(--color-warning); }
+
+/* ── Loading spinner ── */
+.spinner-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-12);
+}
+.spinner {
+  width: 36px;
+  height: 36px;
+  border: 3px solid var(--color-border);
+  border-top-color: var(--color-primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+/* ── Empty state ── */
+.empty-state {
+  text-align: center;
+  padding: var(--space-12) var(--space-6);
+  color: var(--color-muted);
+}
+.empty-state svg { margin: 0 auto var(--space-4); opacity: 0.4; }
+.empty-state h3  { font-size: var(--font-size-lg); margin-bottom: var(--space-2); }
+
+/* ── Tables ── */
+.table-amms { width: 100%; border-collapse: collapse; font-size: var(--font-size-sm); }
+.table-amms th {
+  background: var(--color-primary-50);
+  color: var(--color-primary);
+  font-weight: 600;
+  padding: 10px 14px;
+  text-align: left;
+  border-bottom: 2px solid var(--color-border);
+  white-space: nowrap;
+}
+.table-amms td {
+  padding: 10px 14px;
+  border-bottom: 1px solid var(--color-border);
+  vertical-align: middle;
+}
+.table-amms tr:last-child td { border-bottom: none; }
+.table-amms tr:hover td { background: var(--color-surface-hover); }
+
+/* ── Responsive layout utility ── */
+@media (max-width: 768px) {
+  .page-header { flex-direction: column; align-items: flex-start; }
+}

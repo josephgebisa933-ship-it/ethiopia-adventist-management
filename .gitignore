@@ -1,0 +1,37 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Builds
+client/dist/
+build/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+server/.env
+*.pem
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Uploads & user content
+server/uploads/
+uploads/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Temp files
+_tmp_*
+*.tmp
